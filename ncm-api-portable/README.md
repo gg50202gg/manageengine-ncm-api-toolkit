@@ -13,7 +13,8 @@
 ```
 ncm-api-portable/
 ├── README.md                 ← 本文件
-├── SYSTEM_PROMPT.md          ← 貼到 AI 的 system prompt（使用規則、安全規範、API 慣例）
+├── SYSTEM_PROMPT.md          ← 貼到 AI 的 system prompt（英文版；部分小模型遵循英文指示較穩定）
+├── SYSTEM_PROMPT.zh-TW.md    ← 同內容繁體中文版（中文模型如 Qwen 建議用這份）
 ├── tools/
 │   ├── openai-tools.json     ← OpenAI 格式 function calling 工具定義（Ollama / vLLM / LM Studio 都吃這個）
 │   ├── tool_schemas.json     ← 同上，中性格式
@@ -80,7 +81,7 @@ server 會自帶使用說明（MCP instructions + prompt `ncm-assistant`）。�
 1. 把整個資料夾放到 Open WebUI 伺服器看得到的位置（Docker 要掛載，例：`-v /opt/ncm-api-portable:/app/ncm-api-portable`）。
 2. Workspace → Tools → ＋ → 貼上 `tools/openwebui_tool.py` 的內容 → 儲存。
 3. 點齒輪設定 Valves：`TOOLKIT_DIR`、`NCM_BASE_URL`、`NCM_API_KEY`、`NCM_INSECURE`、`NCM_READ_ONLY`。
-4. Workspace → Models → 選模型 → System Prompt 貼上 `SYSTEM_PROMPT.md`，勾選這個 Tool。模型的 Function Calling 建議設為 **Native**。
+4. Workspace → Models → 選模型 → System Prompt 貼上 `SYSTEM_PROMPT.zh-TW.md`（或英文版 `SYSTEM_PROMPT.md`），勾選這個 Tool。模型的 Function Calling 建議設為 **Native**。
 5. （選用）Workspace → Knowledge 上傳 `knowledge/` 資料夾，讓不呼叫工具的問答也查得到。
 
 > 也可以改用 MCP：用 `mcpo` 包裝 `mcp_server.py` 後在 Open WebUI 加 OpenAPI 工具伺服器。
@@ -99,7 +100,7 @@ server 會自帶使用說明（MCP instructions + prompt `ncm-assistant`）。�
 - 非 Python 系統可用 CLI：`python3 tools/ncm_tools.py <工具名> '<JSON 參數>'`，stdout 就是要回傳給模型的內容。
 
 ### D. 只有知識庫問答（不能執行工具）
-上傳 `knowledge/` 全部檔案（或把 `ncm-api-knowledge.jsonl` 匯入向量資料庫），System Prompt 貼 `SYSTEM_PROMPT.md`。AI 能回答「用哪支 API、參數怎麼帶」並產生 curl，但**不能自己呼叫**，要由人執行。
+上傳 `knowledge/` 全部檔案（或把 `ncm-api-knowledge.jsonl` 匯入向量資料庫），System Prompt 貼 `SYSTEM_PROMPT.zh-TW.md`（或英文版）。AI 能回答「用哪支 API、參數怎麼帶」並產生 curl，但**不能自己呼叫**，要由人執行。
 - 建議切片大小 ≥ 1500 tokens，或以「一個檔案一個 chunk」匯入，避免同一支 API 的參數表被切開。
 
 ### E. Claude（Claude Code / claude.ai）
