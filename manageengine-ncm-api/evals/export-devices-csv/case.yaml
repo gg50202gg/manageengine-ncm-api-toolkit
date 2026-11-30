@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: export-devices-csv
+expected_outcome: |
+  Writes a Python script that calls the v2 listAllDevices (or getNCMDevicesList) API, pages through all results using rows/page until all records are fetched, reads the API key from an environment variable, handles the self-signed certificate, respects the 100 requests/min rate limit, and writes a CSV with hostname, IP and model/series columns.

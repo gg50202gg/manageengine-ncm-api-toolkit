@@ -1,0 +1,4430 @@
+[
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getunmanageddevices",
+  "title": "Get Unmanaged Devices",
+  "method": "GET",
+  "path": "/api/json/v2/ncmdevice/getUnManagedDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getunmanageddevices"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "listalldevices",
+  "title": "List All Devices",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/listAllDevices",
+  "deprecated": true,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#listalldevices"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "listalldevicesv2",
+  "title": "List All Devices V2",
+  "method": "GET",
+  "path": "/api/json/v2/ncmdevice/listAllDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#listalldevicesv2"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "devicesummary",
+  "title": "Device Summary",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/devSummary",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#devicesummary"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdevicesummaryforresourceid",
+  "title": "Get Device Summary For ResourceID",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getDevSummaryforResId",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdevicesummaryforresourceid"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "updatedevicesysteminformation",
+  "title": "Update Device System Information",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/updateDevSysInfo",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#updatedevicesysteminformation"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdeviceconfigletshistory",
+  "title": "Get Device Configlets History",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getDevConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdeviceconfigletshistory"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdevicesecurityreport",
+  "title": "Get Device Security Report",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/getDevReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdevicesecurityreport"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "adddevicegroup",
+  "title": "Add Device Group",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/addDeviceGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#adddevicegroup"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "updatedevicegroup",
+  "title": "Update Device Group",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/addDeviceGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#updatedevicegroup"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdevicegrouplist",
+  "title": "Get Device Group List",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getDeviceGroupsList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdevicegrouplist"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "listdevicegroupdetails",
+  "title": "List Device Group Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/listDeviceGroupDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#listdevicegroupdetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "backupstatus",
+  "title": "BackUp Status",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/backupStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#backupstatus"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "managedevice",
+  "title": "Manage Device",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/manage",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#managedevice"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "unmanagedevice",
+  "title": "Unmanage Device",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/unmanage",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#unmanagedevice"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "eoldatanotavailable",
+  "title": "EOL Data Not Available",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/eolDataNotAvailable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#eoldatanotavailable"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "eoldevices",
+  "title": "EOL Devices",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/eolDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#eoldevices"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "eolannounceddevices",
+  "title": "EOL Announced Devices",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/eolAnnouncedDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#eolannounceddevices"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "updatedns",
+  "title": "Update DNS",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/updateDNS",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#updatedns"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "devicegroupaddprerender",
+  "title": "Device Group Add Prerender",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/deviceGroupEditPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#devicegroupaddprerender"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "devicegroupeditprerender",
+  "title": "Device Group Edit Prerender",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/deviceGroupEditPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#devicegroupeditprerender"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "isprivatedevicegroup",
+  "title": "Is Private Device Group",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/isPrivateDeviceGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#isprivatedevicegroup"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getresourcesforgroups",
+  "title": "Get Resources For Groups",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getResourcesForGroups",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getresourcesforgroups"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getciscoinventory",
+  "title": "Get Cisco Inventory",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getCiscoInventory",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getciscoinventory"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "uploadconfigurationdevicesprerender",
+  "title": "Upload Configuration Devices Prerender",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/uploadConfigDevicesPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#uploadconfigurationdevicesprerender"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "uploadconfigurationdevices",
+  "title": "Upload Configuration Devices",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/uploadConfigDevices",
+  "deprecated": true,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#uploadconfigurationdevices"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "uploadconfigurationprerenderbydraftid",
+  "title": "Upload Configuration Prerender By DraftID",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/uploadConfigPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#uploadconfigurationprerenderbydraftid"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "uploadconfigurationprerenderbyversionid",
+  "title": "Upload Configuration Prerender By VersionID",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/uploadConfigPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#uploadconfigurationprerenderbyversionid"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "devicetemplates",
+  "title": "Device Templates",
+  "method": "GET",
+  "path": "/api/json/v2/ncmdevice/deviceTemplates",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#devicetemplates"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "multiconfigurationtemplates",
+  "title": "Multi Configuration Templates",
+  "method": "GET",
+  "path": "/api/json/v2/ncmdevice/multiConfigTemplates",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#multiconfigurationtemplates"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "shareddevicetemplates",
+  "title": "Shared Device Templates",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/sharedDeviceTemplates",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#shareddevicetemplates"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "isipaddressavailable",
+  "title": "Is IPAddress Available",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/isIPAvailable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#isipaddressavailable"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "configurationconflicts",
+  "title": "Configuration Conflicts",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/configConflicts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#configurationconflicts"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "configurationnoconflicts",
+  "title": "Configuration No Conflicts",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/configNoConflicts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#configurationnoconflicts"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "configurationnotbackedup",
+  "title": "Configuration Not Backed Up",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/configNotBackedUp",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#configurationnotbackedup"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getresources",
+  "title": "Get Resources",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getResources",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getresources"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getconfigurationcontents",
+  "title": "Get Configuration Contents",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getConfigContents",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getconfigurationcontents"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getconfigurationfiletypes",
+  "title": "Get Configuration File Types",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getConfigFileTypes",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getconfigurationfiletypes"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getncmdeviceslist",
+  "title": "Get NCM Devices List",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getNCMDevicesList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getncmdeviceslist"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "baselinerunningconflict",
+  "title": "Baseline Running Conflict",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/baseRunningConflict",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#baselinerunningconflict"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "baselinerunningnoconflict",
+  "title": "Baseline Running No Conflict",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/baseRunningNoConflict",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#baselinerunningnoconflict"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "updatehostusingsnmp",
+  "title": "Update Host Using SNMP",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/updateHostUsingSNMP",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#updatehostusingsnmp"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "synchostnamefromopm",
+  "title": "Sync Hostname From OPM",
+  "method": "POST",
+  "path": "\"http://localhost:8060/api/json/ncmdevice/syncHostnameFromOPM",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#synchostnamefromopm"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "updatencminterfacedetails",
+  "title": "Update NCM Interface Details",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/updateNCMInterfaceDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#updatencminterfacedetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "discovervlandetails",
+  "title": "Discover VLAN Details",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/discoverVlanDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#discovervlandetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdevicevlandetails",
+  "title": "Get Device VLAN Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getDevVlanDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdevicevlandetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getinterfacevlanlastchangedetails",
+  "title": "Get Interface VLAN Last Change Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getIntfVlanLastChangeDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getinterfacevlanlastchangedetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdeviceinterfaces",
+  "title": "Get Device Interfaces",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getV2DevInterfaces",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdeviceinterfaces"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getncmnoninventorydevicesfromopm",
+  "title": "Get NCM Non Inventory Devices From OPM",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getNcmNonInventoryDevicesFromOpm",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getncmnoninventorydevicesfromopm"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "handlermmshortfall",
+  "title": "Handle RMM Shortfall",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/handleRMMShortfall",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#handlermmshortfall"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getdevicecount",
+  "title": "Get Device Count",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getDeviceCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getdevicecount"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "deletedevice",
+  "title": "Delete Device",
+  "method": "POST",
+  "path": "/api/json/ncmdevice/deleteDevice",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#deletedevice"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getarubapowersupplydetails",
+  "title": "Get Aruba Power Supply Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getArubaPowerSupplyDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getarubapowersupplydetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getarubamoduledetails",
+  "title": "Get Aruba Module Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getArubaModuleDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getarubamoduledetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getarubastackinfodetails",
+  "title": "Get Aruba Stack Info Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getArubaCXStackInfo",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getarubastackinfodetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getarubastackmemberdetails",
+  "title": "Get Aruba Stack Member Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getArubaCXStackMemberDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getarubastackmemberdetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getarubatransceiverdetails",
+  "title": "Get Aruba Transceiver Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getArubaTransceiverDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getarubatransceiverdetails"
+ },
+ {
+  "category": "rest-api-ncm",
+  "anchor": "getarubainventorydetails",
+  "title": "Get Aruba Inventory Details",
+  "method": "GET",
+  "path": "/api/json/ncmdevice/getArubaInventoryDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/rest-api-ncm.html#getarubainventorydetails"
+ },
+ {
+  "category": "backup",
+  "anchor": "getbackupoperationhistory",
+  "title": "Get Backup Operation History",
+  "method": "GET",
+  "path": "/api/json/ncmbackup/getBackupsList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/backup.html#getbackupoperationhistory"
+ },
+ {
+  "category": "backup",
+  "anchor": "getrecentbackupoperationhistory",
+  "title": "Get Recent Backup Operation History",
+  "method": "GET",
+  "path": "/api/json/ncmbackup/getLastBackupsList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/backup.html#getrecentbackupoperationhistory"
+ },
+ {
+  "category": "backup",
+  "anchor": "executebackup",
+  "title": "Execute Backup",
+  "method": "POST",
+  "path": "/api/json/ncmbackup/exeBackup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/backup.html#executebackup"
+ },
+ {
+  "category": "change-management",
+  "anchor": "getchangemanagementtemplatedetails",
+  "title": "Get Change Management Template Details",
+  "method": "GET",
+  "path": "/api/json/ncmchange/getNotificationActionDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#getchangemanagementtemplatedetails"
+ },
+ {
+  "category": "change-management",
+  "anchor": "listallchangemanagementtemplate",
+  "title": "List All Change Management Template",
+  "method": "GET",
+  "path": "/api/json/ncmchange/getNotificationActionList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#listallchangemanagementtemplate"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addbackupchangemanagementprofile",
+  "title": "Add BackUp Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addbackupchangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addconfigletschangemanagementprofile",
+  "title": "Add Configlets Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addconfigletschangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addcompliancechangemanagementprofile",
+  "title": "Add Compliance Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addcompliancechangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addfirmwarevulnerabilitychangemanagementprofile",
+  "title": "Add FirmwareVulnerability Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addfirmwarevulnerabilitychangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addconfigchangechangemanagementprofile",
+  "title": "Add ConfigChange Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addconfigchangechangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addstartupconflictchangemanagementprofile",
+  "title": "Add Startup Conflict Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addstartupconflictchangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addbaselineconflictchangemanagementprofile",
+  "title": "Add BaseLine Conflict Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addbaselineconflictchangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addapprovalrequestchangemanagementprofile",
+  "title": "Add Approval Request Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addapprovalrequestchangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "addeoleoschangemanagementprofile",
+  "title": "Add EOL EOS Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/addNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#addeoleoschangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "deletechangemanagementprofile",
+  "title": "Delete Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/deleteNotificationRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#deletechangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "getchangemanagementprofiledetails",
+  "title": "Get Change management Profile Details",
+  "method": "GET",
+  "path": "/api/json/ncmchange/getNotificationRuleDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#getchangemanagementprofiledetails"
+ },
+ {
+  "category": "change-management",
+  "anchor": "getchangemanagementprofilelist",
+  "title": "Get Change Management Profile List",
+  "method": "GET",
+  "path": "/api/json/ncmchange/getNotificationRuleList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#getchangemanagementprofilelist"
+ },
+ {
+  "category": "change-management",
+  "anchor": "togglechangemanagementprofile",
+  "title": "Toggle Change Management Profile",
+  "method": "POST",
+  "path": "/api/json/ncmchange/toggleNotificationRuleStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#togglechangemanagementprofile"
+ },
+ {
+  "category": "change-management",
+  "anchor": "deletechangemanagementtemplate",
+  "title": "Delete Change Management Template",
+  "method": "POST",
+  "path": "/api/json/ncmchange/deleteNotificationAction",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#deletechangemanagementtemplate"
+ },
+ {
+  "category": "change-management",
+  "anchor": "getchangemanagementauditreport",
+  "title": "Get Change Management Audit Report",
+  "method": "GET",
+  "path": "/api/json/ncmchange/getNotificationRuleAudit",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/change-management.html#getchangemanagementauditreport"
+ },
+ {
+  "category": "client",
+  "anchor": "getapiclientgrid",
+  "title": "Get Api Client Grid",
+  "method": "GET",
+  "path": "/api/json/ncmclient/getApiClientGrid",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/client.html#getapiclientgrid"
+ },
+ {
+  "category": "compliance",
+  "anchor": "runcompliancecheck",
+  "title": "Run Compliance Check",
+  "method": "POST",
+  "path": "/api/json/v2/ncmcompliance/exeComplianceCheck",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#runcompliancecheck"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getlistofcompliancerules",
+  "title": "Get List of Compliance Rules",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCmpRules",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getlistofcompliancerules"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getallcompliancerulesv2",
+  "title": "Get All Compliance Rules V2",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getCmpRules",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getallcompliancerulesv2"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getallofcompliancerulegroups",
+  "title": "Get All of Compliance Rule Groups",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getComplianceGroups",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getallofcompliancerulegroups"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getallcompliancerulegroupsv2",
+  "title": "Get All Compliance Rule Groups V2",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getComplianceGroups",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getallcompliancerulegroupsv2"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcompliancetreejsondata",
+  "title": "Get Compliance Tree JSON Data",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCompTreeData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcompliancetreejsondata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpolicygroupmetadata",
+  "title": "Get Policy Group Metadata",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getPolicyGroupMetaData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpolicygroupmetadata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpolicymetadata",
+  "title": "Get Policy Metadata",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getPolicyMetaData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpolicymetadata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulegroupmetadata",
+  "title": "Get Rule Group Metadata",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleGroupMetaData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulegroupmetadata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulemetadata",
+  "title": "Get Rule Metadata",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleMetaData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulemetadata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getallcommandtemplatenames",
+  "title": "Get All Command Template Names",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCommandTemplates",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getallcommandtemplatenames"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getallglobalvariables",
+  "title": "Get All Global Variables",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getGlobalVariables",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getallglobalvariables"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getadhocresultforrules",
+  "title": "Get Adhoc Result For Rules",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getAdhocRulesList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getadhocresultforrules"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getallcompliancepolicynames",
+  "title": "Get All Compliance Policy Names",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getAllPolicyNames",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getallcompliancepolicynames"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcompleteruleresultdetails",
+  "title": "Get Complete Rule Result Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcompleteruleresultdetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcommandexecutionoutput",
+  "title": "Get Command Execution Output",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleCommandOutputResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcommandexecutionoutput"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcommandtemplatedetails",
+  "title": "Get Command Template Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCommandTemplateDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcommandtemplatedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcompliancedetails",
+  "title": "Get Compliance Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getComplianceDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcompliancedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpolicycompliancemetadatav2",
+  "title": "Get Policy Compliance Metadata V2",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getComplianceDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpolicycompliancemetadatav2"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpoliciesofapolicystandard",
+  "title": "Get Policies of a Policy Standard",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCompliancePoliciesList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpoliciesofapolicystandard"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpolicycolumnmodel",
+  "title": "Get Policy Column Model",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getColModelForPolicy",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpolicycolumnmodel"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpolicyresultdata",
+  "title": "Get Policy Result Data",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCompliancePolicyResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpolicyresultdata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulegroupcolumnmodel",
+  "title": "Get Rule Group Column Model",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getColModelForRuleGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulegroupcolumnmodel"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulegroupresultdata",
+  "title": "Get Rule Group Result Data",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getComplianceRuleGroupResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulegroupresultdata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcomplianceruleresult",
+  "title": "Get Compliance Rule Result",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getComplianceRuleResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcomplianceruleresult"
+ },
+ {
+  "category": "compliance",
+  "anchor": "markorunmarkapolicyasfavourite",
+  "title": "Mark or Unmark a Policy as Favourite",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/addRemovePolicyAsFavourite",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#markorunmarkapolicyasfavourite"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulecompliancedetails",
+  "title": "Get Rule Compliance Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleCompliances",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulecompliancedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulecompliancedetailsv2",
+  "title": "Get Rule Compliance Details V2",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getRuleCompliances",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulecompliancedetailsv2"
+ },
+ {
+  "category": "compliance",
+  "anchor": "exportapolicyasxml",
+  "title": "Export a Policy as XML",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/exportPolicy",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#exportapolicyasxml"
+ },
+ {
+  "category": "compliance",
+  "anchor": "exportrulegroupsasxml",
+  "title": "Export Rule Groups as XML",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/exportRuleGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#exportrulegroupsasxml"
+ },
+ {
+  "category": "compliance",
+  "anchor": "exportrulesasxml",
+  "title": "Export Rules as XML",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/exportRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#exportrulesasxml"
+ },
+ {
+  "category": "compliance",
+  "anchor": "updaterulecompliancestatus",
+  "title": "Update Rule Compliance Status",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/updateRuleComplianceStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#updaterulecompliancestatus"
+ },
+ {
+  "category": "compliance",
+  "anchor": "enableapolicyorrulegrouporrule",
+  "title": "Enable a Policy or Rule Group or Rule",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/enableDisableComplianceEntity",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#enableapolicyorrulegrouporrule"
+ },
+ {
+  "category": "compliance",
+  "anchor": "disableapolicyorrulegrouporrule",
+  "title": "Disable a Policy or Rule Group or Rule",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/enableDisableComplianceEntity",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#disableapolicyorrulegrouporrule"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcompliancepopuptable",
+  "title": "Get Compliance Popup Table",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getCompliancePopupTable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcompliancepopuptable"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getruleprerenderdata",
+  "title": "Get Rule Prerender Data",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getRulePreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getruleprerenderdata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulegroupassociations",
+  "title": "Get Rule Group Associations",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleGroupAssociation",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulegroupassociations"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getruleassociations",
+  "title": "Get Rule Associations",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleAssociation",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getruleassociations"
+ },
+ {
+  "category": "compliance",
+  "anchor": "updaterulegroupassociations",
+  "title": "Update Rule Group Associations",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/ruleGroupAssociation",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#updaterulegroupassociations"
+ },
+ {
+  "category": "compliance",
+  "anchor": "updateruleassociations",
+  "title": "Update Rule Associations",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/ruleAssociation",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#updateruleassociations"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getunassociatedpolicieslist",
+  "title": "Get Unassociated Policies List",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getComplianceList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getunassociatedpolicieslist"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getlistofcompliancerulegroupsv1",
+  "title": "Get List of Compliance Rule Groups v1",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getComplianceGroups",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getlistofcompliancerulegroupsv1"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcompliancedetailsv1",
+  "title": "Get Compliance Details v1",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getComplianceDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcompliancedetailsv1"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getrulecompliancedetailsv1",
+  "title": "Get Rule Compliance Details v1",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getRuleCompliances",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getrulecompliancedetailsv1"
+ },
+ {
+  "category": "compliance",
+  "anchor": "associatepolicies",
+  "title": "Associate Policies",
+  "method": "POST",
+  "path": "/api/json/v2/ncmcompliance/exeAssociatePolicies",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#associatepolicies"
+ },
+ {
+  "category": "compliance",
+  "anchor": "associatepoliciesandruncompliancecheck",
+  "title": "Associate Policies and Run Compliance Check",
+  "method": "POST",
+  "path": "/api/json/v2/ncmcompliance/exeAssociatePolicies",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#associatepoliciesandruncompliancecheck"
+ },
+ {
+  "category": "compliance",
+  "anchor": "addrulegroupprerenderdata",
+  "title": "Add Rule Group Prerender Data",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getRuleGroupPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#addrulegroupprerenderdata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "editrulegroupprerenderdata",
+  "title": "Edit Rule Group Prerender Data",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getRuleGroupPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#editrulegroupprerenderdata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "editpolicyprerenderdata",
+  "title": "Edit Policy Prerender Data",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getPolicyPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#editpolicyprerenderdata"
+ },
+ {
+  "category": "compliance",
+  "anchor": "addpolicyprerenderdetails",
+  "title": "Add Policy Prerender Details",
+  "method": "GET",
+  "path": "/api/json/v2/ncmcompliance/getPolicyPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#addpolicyprerenderdetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getresourcepolicyinformation",
+  "title": "Get Resource Policy Information",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getResPolicyInfo",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getresourcepolicyinformation"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcentralpolicieslist",
+  "title": "Get Central Policies List",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCentralComplianceList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcentralpolicieslist"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcompliancepolicyviolations",
+  "title": "Get Compliance Policy Violations",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCompliancePolicyViolations",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcompliancepolicyviolations"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvgridseveritycount",
+  "title": "Get FV Grid Severity Count",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmwareVulnerabilityGridSeverityCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvgridseveritycount"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdetails",
+  "title": "Get FV Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getncmfvlistallsubgrid",
+  "title": "Get NCM FV List All Sub Grid",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getNCMFirmwareVulListAllSubGrid",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getncmfvlistallsubgrid"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvlastupdatedetails",
+  "title": "Get FV Last Update Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFVLastUpdatedDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvlastupdatedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "savefvcvestatevalues",
+  "title": "Save FV Cve State Values",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/saveFirmwareVulnerabilityCveStateValues",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#savefvcvestatevalues"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcvedetailsforfvcvesearchtool",
+  "title": "Get Cve Details For FV Cve Search Tool",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCveDetailsForFirmwareVulnerabilityCveSearchTool",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcvedetailsforfvcvesearchtool"
+ },
+ {
+  "category": "compliance",
+  "anchor": "stopcvesearchtool",
+  "title": "Stop Cve Search Tool",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/stopCveSearchTool",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#stopcvesearchtool"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcvegriddetailsforsearch",
+  "title": "Get Cve Grid Details For Search",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCveGridDetailsForSearchTool",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcvegriddetailsforsearch"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdashboardtable",
+  "title": "Get FV Dashboard Table",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmwareVulnerabilityDashBoardTable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdashboardtable"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvgrid",
+  "title": "Get FV Grid",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnGrid",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvgrid"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getsnapshotfvdetails",
+  "title": "Get Snap Shot FV Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getSnapshotFirmwareVulnerabilityDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getsnapshotfvdetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcvedetailsforfv",
+  "title": "Get Cve Details For FV",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCveDetailsForFirmwareVulnerability",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcvedetailsforfv"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getcveaffecteddevicedetails",
+  "title": "Get Cve Affected Device Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getCveAffectedDeviceDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getcveaffecteddevicedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "startfvsyncprocess",
+  "title": "Start FV Sync Process",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/startFirmwareVulDataSyncProcess",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#startfvsyncprocess"
+ },
+ {
+  "category": "compliance",
+  "anchor": "setfvperiodicupdatetime",
+  "title": "Set FV Periodic Update Time",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/setFirmwareVulnerabilityPeriodicUpdateTime",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#setfvperiodicupdatetime"
+ },
+ {
+  "category": "compliance",
+  "anchor": "savecommentvalcvedetails",
+  "title": "Save Comment Val Cve Details",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/saveCommentValCveDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#savecommentvalcvedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdevicereporttable",
+  "title": "Get FV Device Report Table",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulDeviceReportTable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdevicereporttable"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvversiondashtable",
+  "title": "Get FV Version Dash Table",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulVersionDashTable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvversiondashtable"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvcveseveritystatus",
+  "title": "Get FV Cve Severity Status",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulCveSeverityStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvcveseveritystatus"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdeviceseveritystatus",
+  "title": "Get FV Device Severity Status",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulDeviceSeverityStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdeviceseveritystatus"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvversionseveritystatus",
+  "title": "Get FV Version Severity Status",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulVersionSeverityStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvversionseveritystatus"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdashdatacount",
+  "title": "Get FV Dash Data Count",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulDashDataCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdashdatacount"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvhvdevicedashtable",
+  "title": "Get FV HV Device Dash Table",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulHighVulDeviceDashTable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvhvdevicedashtable"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdiscoverdashwidgetcount",
+  "title": "Get FV Discover Dash Wid Get Count",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulDiscoverDashWidgetCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdiscoverdashwidgetcount"
+ },
+ {
+  "category": "compliance",
+  "anchor": "requestfvdataupdate",
+  "title": "Request FV Data Update",
+  "method": "POST",
+  "path": "/api/json/ncmcompliance/requestFirmVulDataUpdate",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#requestfvdataupdate"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvexposeddeviceslist",
+  "title": "Get FV Exposed Devices List",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnExposedDevicesList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvexposeddeviceslist"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvexposeddevicevul",
+  "title": "Get FV Exposed Device Vul",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulExposedDeviceVul",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvexposeddevicevul"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvversionsubtable",
+  "title": "Get FV Version Sub Table",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulVersionSubTable",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvversionsubtable"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvexposeddevicedashcount",
+  "title": "Get FV Exposed Device Dash Count",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnExposedDeviceDashCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvexposeddevicedashcount"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvversiondistdashcount",
+  "title": "Get FV Version Dist Dash Count",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnVersionDistDashCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvversiondistdashcount"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdevicewithpatchescount",
+  "title": "Get FV Device With Patches Count",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnDevicesWithPatchesCount",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdevicewithpatchescount"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvpatcheslist",
+  "title": "Get FV Patches List",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnPatchesList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvpatcheslist"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvdevicepatches",
+  "title": "Get FV Device Patches",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getFirmVulnDevicePatches",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvdevicepatches"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getpatchtreedetails",
+  "title": "Get Patch Tree Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getPatchTreeDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getpatchtreedetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvlatestpatchdetails",
+  "title": "Get FV Latest Patch Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getVulnLatestPatchDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvlatestpatchdetails"
+ },
+ {
+  "category": "compliance",
+  "anchor": "getfvpatchcvedetails",
+  "title": "Get FV Patch Cve Details",
+  "method": "GET",
+  "path": "/api/json/ncmcompliance/getVulnPatchCveDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/compliance.html#getfvpatchcvedetails"
+ },
+ {
+  "category": "config",
+  "anchor": "listallconfigurations",
+  "title": "List All Configurations",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/listAllConfigs",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#listallconfigurations"
+ },
+ {
+  "category": "config",
+  "anchor": "getdevicechanges",
+  "title": "Get Device Changes",
+  "method": "GET",
+  "path": "/api/json/v2/ncmconfig/getDevChanges",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getdevicechanges"
+ },
+ {
+  "category": "config",
+  "anchor": "getcurrentconfigurationfiles",
+  "title": "Get Current Configuration Files",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getCurrentConfigFiles",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getcurrentconfigurationfiles"
+ },
+ {
+  "category": "config",
+  "anchor": "getconflictdifferencedetails",
+  "title": "Get Conflict Difference Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getConflictDiffdetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getconflictdifferencedetails"
+ },
+ {
+  "category": "config",
+  "anchor": "getlateststartuprunningversion",
+  "title": "Get Latest StartupRunning Version",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getStartupRunningVersion",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getlateststartuprunningversion"
+ },
+ {
+  "category": "config",
+  "anchor": "getconfigurationfilesummary",
+  "title": "Get Configuration File Summary",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getConfigFileSummary",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getconfigurationfilesummary"
+ },
+ {
+  "category": "config",
+  "anchor": "getconfigurationfiledetails",
+  "title": "Get Configuration File Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getConfigFileDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getconfigurationfiledetails"
+ },
+ {
+  "category": "config",
+  "anchor": "executeconfigurationsyncaction",
+  "title": "Execute Configuration Sync Action",
+  "method": "POST",
+  "path": "/api/json/ncmconfig/exeConfigSyncAction",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#executeconfigurationsyncaction"
+ },
+ {
+  "category": "config",
+  "anchor": "addnewdraft",
+  "title": "Add New Draft",
+  "method": "POST",
+  "path": "/api/json/ncmconfig/exeNewDraft",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#addnewdraft"
+ },
+ {
+  "category": "config",
+  "anchor": "deletedraft",
+  "title": "Delete Draft",
+  "method": "POST",
+  "path": "/api/json/ncmconfig/deleteDraft",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#deletedraft"
+ },
+ {
+  "category": "config",
+  "anchor": "getversiondetails",
+  "title": "Get Version Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getVersionDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getversiondetails"
+ },
+ {
+  "category": "config",
+  "anchor": "authorizeunauthorizeaconfigurationversion",
+  "title": "Authorize Unauthorize a Configuration Version",
+  "method": "POST",
+  "path": "/api/json/ncmconfig/exeAuthorize",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#authorizeunauthorizeaconfigurationversion"
+ },
+ {
+  "category": "config",
+  "anchor": "setaconfigversionasbaseline",
+  "title": "Set a Config Version as Baseline",
+  "method": "POST",
+  "path": "/api/json/ncmconfig/exeSetasBaseLine",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#setaconfigversionasbaseline"
+ },
+ {
+  "category": "config",
+  "anchor": "getdevicedrafts",
+  "title": "Get Device Drafts",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getDevDrafts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getdevicedrafts"
+ },
+ {
+  "category": "config",
+  "anchor": "getalldrafts",
+  "title": "Get All Drafts",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getAllDrafts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getalldrafts"
+ },
+ {
+  "category": "config",
+  "anchor": "getdraftdetails",
+  "title": "Get Draft Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getDraftDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getdraftdetails"
+ },
+ {
+  "category": "config",
+  "anchor": "gettheconfigurationdiffdetailswithpreviousversionandbaselineversion",
+  "title": "Get the configuration diff details with previous version and baseline version",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getConfigFileVersionDiff",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#gettheconfigurationdiffdetailswithpreviousversionandbaselineversion"
+ },
+ {
+  "category": "config",
+  "anchor": "getonlytheconfigversiondetails",
+  "title": "Get only the config version details",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getConfigVersionDetailsOnly",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getonlytheconfigversiondetails"
+ },
+ {
+  "category": "config",
+  "anchor": "getonlytheconfigurationcontent",
+  "title": "Get only the configuration content",
+  "method": "GET",
+  "path": "/api/json/ncmconfig/getConfigFileContentOnly",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/config.html#getonlytheconfigurationcontent"
+ },
+ {
+  "category": "configlets",
+  "anchor": "listconfigletgroups",
+  "title": "List Configlet Groups",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/listConfigletGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#listconfigletgroups"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getaconfigletdetails",
+  "title": "Get a Configlet Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/configletGroupPrereder",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getaconfigletdetails"
+ },
+ {
+  "category": "configlets",
+  "anchor": "listconfigletsassociatedwithgroup",
+  "title": "List Configlets Associated with Group",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/listConfigletsOfGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#listconfigletsassociatedwithgroup"
+ },
+ {
+  "category": "configlets",
+  "anchor": "addconfigletgroup",
+  "title": "Add Configlet Group",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/addConfigletGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#addconfigletgroup"
+ },
+ {
+  "category": "configlets",
+  "anchor": "editconfigletgroup",
+  "title": "Edit Configlet Group",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/editConfigletGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#editconfigletgroup"
+ },
+ {
+  "category": "configlets",
+  "anchor": "deleteconfigletgroup",
+  "title": "Delete Configlet Group",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/deleteConfigletGroup",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#deleteconfigletgroup"
+ },
+ {
+  "category": "configlets",
+  "anchor": "createconfigletregex",
+  "title": "Create Configlet Regex",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/addNCMRegex",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#createconfigletregex"
+ },
+ {
+  "category": "configlets",
+  "anchor": "updateconfigletregex",
+  "title": "Update Configlet Regex",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/addNCMRegex",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#updateconfigletregex"
+ },
+ {
+  "category": "configlets",
+  "anchor": "deleteconfigletregexes",
+  "title": "Delete Configlet Regexes",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/deleteNCMRegex",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#deleteconfigletregexes"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getconfigletregexdetails",
+  "title": "Get Configlet Regex Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/ncmRegexPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getconfigletregexdetails"
+ },
+ {
+  "category": "configlets",
+  "anchor": "listallconfigletregexes",
+  "title": "List All Configlet Regexes",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/listAllNCMRegex",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#listallconfigletregexes"
+ },
+ {
+  "category": "configlets",
+  "anchor": "addprogrammableconfiglet",
+  "title": "Add Programmable Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/addProConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#addprogrammableconfiglet"
+ },
+ {
+  "category": "configlets",
+  "anchor": "updateprogrammableconfiglet",
+  "title": "Update Programmable Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/addProConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#updateprogrammableconfiglet"
+ },
+ {
+  "category": "configlets",
+  "anchor": "listprogrammableconfiglet",
+  "title": "List Programmable Configlet",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/listProConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#listprogrammableconfiglet"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getconfigletvariables",
+  "title": "Get Configlet Variables",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/getConfigletVariables",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getconfigletvariables"
+ },
+ {
+  "category": "configlets",
+  "anchor": "programmableconfigletexecutiondetails",
+  "title": "Programmable Configlet Execution Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/proConfigletsExecutionPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#programmableconfigletexecutiondetails"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getrestapicredentials",
+  "title": "Get REST API Credentials",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/getRestAPICredentials",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getrestapicredentials"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getallresttemplates",
+  "title": "Get All REST Templates",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getAllRESTTemplates",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getallresttemplates"
+ },
+ {
+  "category": "configlets",
+  "anchor": "gettesttemplatedetails",
+  "title": "Get TEST Template Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getRESTTemplateDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#gettesttemplatedetails"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getallrestconfiglets",
+  "title": "Get All REST Configlets",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getAllRESTOperations",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getallrestconfiglets"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getrestconfigletdetails",
+  "title": "Get REST Configlet Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getRESTConfigletDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getrestconfigletdetails"
+ },
+ {
+  "category": "configlets",
+  "anchor": "executerestapi",
+  "title": "Execute REST API",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/execAPI",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#executerestapi"
+ },
+ {
+  "category": "configlets",
+  "anchor": "executerestapiandgetresult",
+  "title": "Execute REST Api and Get Result",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/execAPIAndGetResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#executerestapiandgetresult"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getrestobjectlistfromadevice",
+  "title": "Get REST Object List from a device",
+  "method": "POST",
+  "path": "/api/json/ncmconfiglets/getMKeyObjectList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getrestobjectlistfromadevice"
+ },
+ {
+  "category": "configlets",
+  "anchor": "retrieverestobjectdetails",
+  "title": "Retrieve REST Object Details",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getMKeyObjectDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#retrieverestobjectdetails"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getassociatedrestconfiglets",
+  "title": "Get Associated REST Configlets",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getRESTListActions",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getassociatedrestconfiglets"
+ },
+ {
+  "category": "configlets",
+  "anchor": "getrestconfigletshistory",
+  "title": "Get REST Configlets History",
+  "method": "GET",
+  "path": "/api/json/ncmconfiglets/getRESTConfigletHistory",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/configlets.html#getrestconfigletshistory"
+ },
+ {
+  "category": "controllers",
+  "anchor": "addeditcontroller",
+  "title": "Add Edit Controller",
+  "method": "POST",
+  "path": "/api/json/ncmcontrollers/addEditController",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#addeditcontroller"
+ },
+ {
+  "category": "controllers",
+  "anchor": "deletecontroller",
+  "title": "Delete Controller",
+  "method": "POST",
+  "path": "/api/json/ncmcontrollers/deleteController",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#deletecontroller"
+ },
+ {
+  "category": "controllers",
+  "anchor": "getcontrollerdetails",
+  "title": "Get Controller Details",
+  "method": "GET",
+  "path": "/api/json/ncmcontrollers/getControllerDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#getcontrollerdetails"
+ },
+ {
+  "category": "controllers",
+  "anchor": "refreshcontrollerinventory",
+  "title": "Refresh Controller Inventory",
+  "method": "POST",
+  "path": "/api/json/ncmcontrollers/refreshControllerInventory",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#refreshcontrollerinventory"
+ },
+ {
+  "category": "controllers",
+  "anchor": "getcontrollertemplates",
+  "title": "Get Controller Templates",
+  "method": "GET",
+  "path": "/api/json/ncmcontrollers/getControllerTemplates",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#getcontrollertemplates"
+ },
+ {
+  "category": "controllers",
+  "anchor": "getcontrollercredentialfields",
+  "title": "Get Controller Credential Fields",
+  "method": "GET",
+  "path": "/api/json/ncmcontrollers/getControllerCredentialFields",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#getcontrollercredentialfields"
+ },
+ {
+  "category": "controllers",
+  "anchor": "listcontrollers",
+  "title": "List Controllers",
+  "method": "GET",
+  "path": "/api/json/ncmcontrollers/listControllers",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/controllers.html#listcontrollers"
+ },
+ {
+  "category": "dashboard",
+  "anchor": "getdashboardsummarymobile",
+  "title": "Get DashBoard Summary Mobile",
+  "method": "GET",
+  "path": "/api/json/ncmdashboard/getDashboardSummaryMobile",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/dashboard.html#getdashboardsummarymobile"
+ },
+ {
+  "category": "dashboard",
+  "anchor": "getconfigurationconflictstatus",
+  "title": "Get Configuration Conflict Status",
+  "method": "GET",
+  "path": "/api/json/ncmdashboard/getConfigConflictStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/dashboard.html#getconfigurationconflictstatus"
+ },
+ {
+  "category": "dashboard",
+  "anchor": "getcompliancestatus",
+  "title": "Get Compliance Status",
+  "method": "GET",
+  "path": "/api/json/ncmdashboard/getComplianceStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/dashboard.html#getcompliancestatus"
+ },
+ {
+  "category": "enterprise",
+  "anchor": "opmanagerlistprobes",
+  "title": "OPManager List Probes",
+  "method": "GET",
+  "path": "/api/json/admin/listProbes",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/enterprise.html#opmanagerlistprobes"
+ },
+ {
+  "category": "enterprise",
+  "anchor": "ncmlistprobes",
+  "title": "NCM List Probes",
+  "method": "GET",
+  "path": "/api/json/enterprise/listProbes",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/enterprise.html#ncmlistprobes"
+ },
+ {
+  "category": "eol",
+  "anchor": "starteoldatasyncprocess",
+  "title": "Start EOL Data Sync Process",
+  "method": "POST",
+  "path": "/api/json/ncmeol/startEolDataSyncProcess",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#starteoldatasyncprocess"
+ },
+ {
+  "category": "eol",
+  "anchor": "geteollastupdateddetails",
+  "title": "Get EOL Last Updated Details",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getEolLastUpdatedDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#geteollastupdateddetails"
+ },
+ {
+  "category": "eol",
+  "anchor": "seteolperiodicupdatetime",
+  "title": "Set EOL Periodic Update Time",
+  "method": "POST",
+  "path": "/api/json/ncmeol/setEolPeriodicUpdateTime",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#seteolperiodicupdatetime"
+ },
+ {
+  "category": "eol",
+  "anchor": "geteolfilterdetails",
+  "title": "Get EOL Filter Details",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getEolFilterDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#geteolfilterdetails"
+ },
+ {
+  "category": "eol",
+  "anchor": "geteoldetails",
+  "title": "Get EOL Details",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getEolDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#geteoldetails"
+ },
+ {
+  "category": "eol",
+  "anchor": "geteoldashboardstatus",
+  "title": "Get EOL Dashboard Status",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getEolDashboardStats",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#geteoldashboardstatus"
+ },
+ {
+  "category": "eol",
+  "anchor": "geteolsummary",
+  "title": "Get EOL Summary",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getEolSummary",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#geteolsummary"
+ },
+ {
+  "category": "eol",
+  "anchor": "getupcomingeoldevices",
+  "title": "Get Upcoming EOL Devices",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getUpcomingEolDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#getupcomingeoldevices"
+ },
+ {
+  "category": "eol",
+  "anchor": "getrecentlyexpiredeoldevices",
+  "title": "Get Recently Expired EOL Devices",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getRecentlyExpiredEolDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#getrecentlyexpiredeoldevices"
+ },
+ {
+  "category": "eol",
+  "anchor": "getreplacementavailableeoldevices",
+  "title": "Get Replacement Available EOL devices",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getReplacementAvailableEolDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#getreplacementavailableeoldevices"
+ },
+ {
+  "category": "eol",
+  "anchor": "geteolunverifiedmodels",
+  "title": "Get EOL UnVerified Models",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getEolUnVerifiedModels",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#geteolunverifiedmodels"
+ },
+ {
+  "category": "eol",
+  "anchor": "getvendorbasedeolsupportedvendors",
+  "title": "Get Vendor Based EOL Supported Vendors",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getVendorBasedEolSupportedVendors",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#getvendorbasedeolsupportedvendors"
+ },
+ {
+  "category": "eol",
+  "anchor": "getvendorbasedeolgriddata",
+  "title": "Get Vendor Based EOL Grid Data",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getVendorBasedEolGridData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#getvendorbasedeolgriddata"
+ },
+ {
+  "category": "eol",
+  "anchor": "getvendorbasedeolcoldata",
+  "title": "Get Vendor Based EOL Col Data",
+  "method": "GET",
+  "path": "/api/json/ncmeol/getVendorBasedEolColData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/eol.html#getvendorbasedeolcoldata"
+ },
+ {
+  "category": "pam",
+  "anchor": "configurepasswordmanager",
+  "title": "Configure Password Manager",
+  "method": "POST",
+  "path": "/api/json/pam/configure",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#configurepasswordmanager"
+ },
+ {
+  "category": "pam",
+  "anchor": "generateapplicationtoken",
+  "title": "Generate Application Token",
+  "method": "POST",
+  "path": "/api/json/pam/generateAppToken",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#generateapplicationtoken"
+ },
+ {
+  "category": "pam",
+  "anchor": "getpasswordmanagersettings",
+  "title": "Get Password Manager Settings",
+  "method": "GET",
+  "path": "/api/json/pam/getSettings",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#getpasswordmanagersettings"
+ },
+ {
+  "category": "pam",
+  "anchor": "syncdevicepasswordsfrompam",
+  "title": "Sync Device Passwords from PAM",
+  "method": "POST",
+  "path": "/api/json/pam/sync",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#syncdevicepasswordsfrompam"
+ },
+ {
+  "category": "pam",
+  "anchor": "deletepamintegration",
+  "title": "Delete PAM Integration",
+  "method": "POST",
+  "path": "/api/json/pam/delete",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#deletepamintegration"
+ },
+ {
+  "category": "pam",
+  "anchor": "testpamconnectivity",
+  "title": "Test PAM Connectivity",
+  "method": "POST",
+  "path": "/api/json/pam/test",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#testpamconnectivity"
+ },
+ {
+  "category": "pam",
+  "anchor": "updatepamintegrationstatus",
+  "title": "Update PAM Integration Status",
+  "method": "POST",
+  "path": "/api/json/pam/updatePAMStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#updatepamintegrationstatus"
+ },
+ {
+  "category": "pam",
+  "anchor": "retrievepamusers",
+  "title": "Retrieve PAM Users",
+  "method": "GET",
+  "path": "/api/json/pam/getUsers",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#retrievepamusers"
+ },
+ {
+  "category": "pam",
+  "anchor": "schedulepamtasks",
+  "title": "Schedule PAM Tasks",
+  "method": "POST",
+  "path": "/api/json/pam/schedule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#schedulepamtasks"
+ },
+ {
+  "category": "pam",
+  "anchor": "getpamtaskdetails",
+  "title": "Get PAM Task Details",
+  "method": "GET",
+  "path": "/api/json/pam/getSchedule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#getpamtaskdetails"
+ },
+ {
+  "category": "pam",
+  "anchor": "pamconfigurationstatus",
+  "title": "PAM Configuration Status",
+  "method": "GET",
+  "path": "/api/json/pam/isPAMConfigured",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#pamconfigurationstatus"
+ },
+ {
+  "category": "pam",
+  "anchor": "retrievesyncoperations",
+  "title": "Retrieve Sync Operations",
+  "method": "GET",
+  "path": "/api/json/pam/getSyncTasks",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#retrievesyncoperations"
+ },
+ {
+  "category": "pam",
+  "anchor": "retrievesyncoperationaccounts",
+  "title": "Retrieve Sync Operation Accounts",
+  "method": "GET",
+  "path": "/api/json/pam/getSyncAccounts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#retrievesyncoperationaccounts"
+ },
+ {
+  "category": "pam",
+  "anchor": "retrievesyncedresources",
+  "title": "Retrieve Synced Resources",
+  "method": "GET",
+  "path": "/api/json/pam/getSharedResources",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#retrievesyncedresources"
+ },
+ {
+  "category": "pam",
+  "anchor": "retrievesharedaccountsforresource",
+  "title": "Retrieve Shared Accounts for Resource",
+  "method": "GET",
+  "path": "/api/json/pam/getSharedAccounts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/pam.html#retrievesharedaccountsforresource"
+ },
+ {
+  "category": "reports",
+  "anchor": "requesttoupdateeoldata",
+  "title": "Request To Update EOL Data",
+  "method": "POST",
+  "path": "/api/json/ncmreports/requestToUpdateEOLEOSData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#requesttoupdateeoldata"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiescsvxlsxreport",
+  "title": "Firmware Vulnerabilities CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exportFVReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiescsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiesexposeddevicescsvxlsxreport",
+  "title": "Firmware Vulnerabilities Exposed Devices CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exportFVReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiesexposeddevicescsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiescvecsvxlsxreport",
+  "title": "Firmware Vulnerabilities CVE CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exportFVReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiescvecsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitieshistorycsvxlsxreport",
+  "title": "Firmware Vulnerabilities History CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exportFVReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitieshistorycsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiespatchescsvxlsxreport",
+  "title": "Firmware Vulnerabilities Patches CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exportFVReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiespatchescsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiesfixtrendcsvxlsxreport",
+  "title": "Firmware Vulnerabilities Fix Trend CSV XLSX Report",
+  "method": "GET",
+  "path": "/client/api/json/ncmreports/exportFVReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiesfixtrendcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "hardwareinventorypdfreport",
+  "title": "Hardware Inventory PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#hardwareinventorypdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionpdfreport",
+  "title": "OS Version PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemodelpdfreport",
+  "title": "Device Model PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemodelpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicestatuspdfreport",
+  "title": "Device Status PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicestatuspdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemanagementstatuspdfreport",
+  "title": "Device Management Status PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemanagementstatuspdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "conflictpdfreport",
+  "title": "Conflict PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#conflictpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "deviceeolpdfreport",
+  "title": "Device EOL PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deviceeolpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "compliancepdfreport",
+  "title": "Compliance PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#compliancepdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiesdevicepdfreport",
+  "title": "Firmware Vulnerabilities Device PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiesdevicepdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiescvepdfreport",
+  "title": "Firmware Vulnerabilities CVE PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiescvepdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitiesversionpdfreport",
+  "title": "Firmware Vulnerabilities Version PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitiesversionpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionhistorypdfreport",
+  "title": "OS Version History PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionhistorypdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialprofilespdfreport",
+  "title": "Device Credential Profiles PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialprofilespdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialspdfreport",
+  "title": "Device Credentials PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialspdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "useraccesspdfreport",
+  "title": "User Access PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#useraccesspdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "configurationuploadrequestpdfreport",
+  "title": "Configuration Upload Request PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configurationuploadrequestpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "userauditpdfreport",
+  "title": "User Audit PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#userauditpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "configurationreviewpdfreport",
+  "title": "Configuration Review PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configurationreviewpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "backupstatuspdfreport",
+  "title": "BackUp Status PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#backupstatuspdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangespdfreports",
+  "title": "Config Changes PDF Reports",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangespdfreports"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangestrendpdfreport",
+  "title": "Config Changes Trend PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangestrendpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "custompdfreport",
+  "title": "Custom PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#custompdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "operationauditpdfreport",
+  "title": "Operation Audit PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#operationauditpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecompliancepdfreport",
+  "title": "Device Compliance PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecompliancepdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "policycompliancepdfreport",
+  "title": "Policy Compliance PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#policycompliancepdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "configdiffpdfreport",
+  "title": "Config Diff PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configdiffpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customtemplateresultpdfreport",
+  "title": "Custom Template Result PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customtemplateresultpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilityandpatchpdfreport",
+  "title": "Firmware Vulnerability and Patch PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilityandpatchpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilityfixtrendpdfreport",
+  "title": "Firmware Vulnerability Fix Trend PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilityfixtrendpdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilityfixtrendcvepdfreport",
+  "title": "Firmware Vulnerability Fix Trend CVE PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilityfixtrendcvepdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicevulnerabilityhistorypdfreport",
+  "title": "Device Vulnerability History PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicevulnerabilityhistorypdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "discoverypdfreport",
+  "title": "Discovery PDF Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportPDFGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#discoverypdfreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "hardwareinventoryreportdata",
+  "title": "Hardware Inventory Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getNetworkInvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#hardwareinventoryreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwareinventoryprerender",
+  "title": "Firmware Inventory Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getUserAccessReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwareinventoryprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwareinventoryreportprerender",
+  "title": "Firmware Inventory Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareInvPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwareinventoryreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "configurationreportprerender",
+  "title": "Configuration Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getPCIReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configurationreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwareinventoryreportdata",
+  "title": "Firmware Inventory Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareInvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwareinventoryreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemodelinventoryreportprerender",
+  "title": "Device Model Inventory Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceModelInvPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemodelinventoryreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemodelinventoryreportdata",
+  "title": "Device Model Inventory Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceModelInvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemodelinventoryreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangesreportdata",
+  "title": "Config Changes Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getConfigChangesReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangesreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangesstatusdata",
+  "title": "Config Changes Status Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getconfigChangesStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangesstatusdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicestatusreportdata",
+  "title": "Device Status Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceStatusReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicestatusreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemgmtstatusreportdata",
+  "title": "Device MGMT Status Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceMgmtStatusReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemgmtstatusreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "deviceauditreportprerender",
+  "title": "Device Audit Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceAuditPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deviceauditreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "deviceauditreportdata",
+  "title": "Device Audit Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceAuditReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deviceauditreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicestatusreportprerender",
+  "title": "Device Status Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDevStatusPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicestatusreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemgmtstatusreportprerender",
+  "title": "Device MGMT Status Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDevMgmtStatusPrerender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemgmtstatusreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangetrendreportdata",
+  "title": "Config Change Trend Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getConfigChangeTrendReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangetrendreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "changetrendreportdata",
+  "title": "Change Trend Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getChangeTrendReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#changetrendreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwareinventoryinnerdata",
+  "title": "Firmware Inventory Inner Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareInvInnerData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwareinventoryinnerdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "deviceinventoryinnerdata",
+  "title": "Device Inventory inner Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceInvInnerData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deviceinventoryinnerdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "deviceresponse",
+  "title": "Device Response",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDevResponse",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deviceresponse"
+ },
+ {
+  "category": "reports",
+  "anchor": "userauditreportdata",
+  "title": "User Audit Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getUserAuditReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#userauditreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "startuprunningconflictreportprerender",
+  "title": "StartUp Running Conflict Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getStarupRunningConflictPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#startuprunningconflictreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangereportprerender",
+  "title": "Config Change Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getConfigChangeReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangereportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangetrendreportprerender",
+  "title": "Config Change Trend Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getConfigChangeTrendReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangetrendreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "eoleosreportprerender",
+  "title": "EOL EOS Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getEOLEOSReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#eoleosreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "compliancereportprerender",
+  "title": "Compliance Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getComplianceReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#compliancereportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "useraccessreportprerender",
+  "title": "User Access Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getUserAccessReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#useraccessreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "configuploadreqreportprerender",
+  "title": "Config Upload Req Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getConfigUploadReqReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configuploadreqreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "userauditreportprerender",
+  "title": "User Audit Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getUserAuditReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#userauditreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "sendreportmail",
+  "title": "Send Report Mail",
+  "method": "POST",
+  "path": "/api/json/ncmreports/sendReportMail",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#sendreportmail"
+ },
+ {
+  "category": "reports",
+  "anchor": "updateeol",
+  "title": "Update EOL",
+  "method": "POST",
+  "path": "/api/json/ncmreports/updateEOL",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#updateeol"
+ },
+ {
+  "category": "reports",
+  "anchor": "configchangeinnerdata",
+  "title": "Config Change Inner Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exeConfigChangeInnerData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configchangeinnerdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitycveprerender",
+  "title": "Firmware Vulnerability CVE Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareVulnerabilityCVERender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitycveprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitydevicereportprerender",
+  "title": "Firmware Vulnerability Device Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareVulDeviceReportRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitydevicereportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitycvereportprerender",
+  "title": "Firmware Vulnerability CVE Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareVulCVEReportRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitycvereportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilityversionreportprerender",
+  "title": "Firmware Vulnerability Version Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmwareVulVersionReportRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilityversionreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "firmwarevulnerabilitypatchreportprerender",
+  "title": "Firmware Vulnerability Patch Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFirmVulnPatchReportRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#firmwarevulnerabilitypatchreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "backupstatusreportdata",
+  "title": "BackUp Status Report Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getBackupStatusReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#backupstatusreportdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "backupstatusreportprerender",
+  "title": "BackUp Status Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getBackupStatusReportRenderer",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#backupstatusreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "fvfixtrendreportprerender",
+  "title": "FV Fix Trend Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFvFixTrendReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#fvfixtrendreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "fvfixtrendcvereportprerender",
+  "title": "FV Fix Trend CVE Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFvFixTrendCveReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#fvfixtrendcvereportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "fvdevicevulnhistoryreportprerender",
+  "title": "FV Device Vuln History Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFvDeviceVulnHistoryReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#fvdevicevulnhistoryreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionhistoryreportprerender",
+  "title": "OS version History Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getOsVersionHistoryReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionhistoryreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialprofilesreportprerender",
+  "title": "Device Credential Profiles Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceCredentialProfilesReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialprofilesreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialsreportprerender",
+  "title": "Device Credentials Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceCredentialsReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialsreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "fvdailytrenddata",
+  "title": "FV Daily Trend Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFVDailyTrendData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#fvdailytrenddata"
+ },
+ {
+  "category": "reports",
+  "anchor": "fvdailytrendcvedata",
+  "title": "FV Daily Trend CVE Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFVDailyTrendDataSubGrid",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#fvdailytrendcvedata"
+ },
+ {
+  "category": "reports",
+  "anchor": "fvdailytrendgraphdata",
+  "title": "FV Daily Trend Graph Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getFVDailyTrendGraphData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#fvdailytrendgraphdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicevulnhistorydata",
+  "title": "Device Vuln History Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceVulnHistory",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicevulnhistorydata"
+ },
+ {
+  "category": "reports",
+  "anchor": "vulndeviceslistdata",
+  "title": "Vuln Devices List Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getVulnDevicesList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#vulndeviceslistdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionlistdata",
+  "title": "OS version List Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getOsVersionsList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionlistdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionhistorydata",
+  "title": "OS Version History Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getOsVersionHistory",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionhistorydata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialprofilesdata",
+  "title": "Device Credential Profiles Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceCredentialProfiles",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialprofilesdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialsdata",
+  "title": "Device Credentials Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceCredentials",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialsdata"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicesandcolumnsofdevicetype",
+  "title": "Devices And Columns Of Device Type",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDevicesAndColumnsOfDevType",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicesandcolumnsofdevicetype"
+ },
+ {
+  "category": "reports",
+  "anchor": "addadvancereport",
+  "title": "Add Advance Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/addAdvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#addadvancereport"
+ },
+ {
+  "category": "reports",
+  "anchor": "editadvancereport",
+  "title": "Edit Advance Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/editAdvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#editadvancereport"
+ },
+ {
+  "category": "reports",
+  "anchor": "deleteadvancereport",
+  "title": "Delete Advance Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/deleteAdvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deleteadvancereport"
+ },
+ {
+  "category": "reports",
+  "anchor": "getadvancereportdetails",
+  "title": "Get Advance Report Details",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getAdvReportDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#getadvancereportdetails"
+ },
+ {
+  "category": "reports",
+  "anchor": "getadvancereportlist",
+  "title": "Get Advance Report List",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getAdvReportList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#getadvancereportlist"
+ },
+ {
+  "category": "reports",
+  "anchor": "exportadvancereport",
+  "title": "Export Advance Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/exportAdvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#exportadvancereport"
+ },
+ {
+  "category": "reports",
+  "anchor": "getadvancereportmeta",
+  "title": "Get Advance Report Meta",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getAdvReportMeta",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#getadvancereportmeta"
+ },
+ {
+  "category": "reports",
+  "anchor": "loadadvancereport",
+  "title": "Load Advance Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/loadAdvReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#loadadvancereport"
+ },
+ {
+  "category": "reports",
+  "anchor": "addnewcustomreport",
+  "title": "Add New Custom Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/addNewCustomReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#addnewcustomreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "editcustomreport",
+  "title": "Edit Custom Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/editCustomReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#editcustomreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "updatecustomreport",
+  "title": "Update Custom Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/updateCustomReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#updatecustomreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "showcustomreportdetails",
+  "title": "Show Custom Report Details",
+  "method": "GET",
+  "path": "/api/json/ncmreports/showCustomReportDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#showcustomreportdetails"
+ },
+ {
+  "category": "reports",
+  "anchor": "listofcustomreport",
+  "title": "List Of Custom Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getListOfCustomReports",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#listofcustomreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customreportcolumnnameandmodel",
+  "title": "Custom Report Column Name and Model",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getCustomReportColNameandModels",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customreportcolumnnameandmodel"
+ },
+ {
+  "category": "reports",
+  "anchor": "hardwareinventorycsvreport",
+  "title": "Hardware Inventory CSV Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#hardwareinventorycsvreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversioncsvxlsxreport",
+  "title": "OS Version CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversioncsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemodelcsvxlsxreport",
+  "title": "Device Model CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemodelcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicemanagementstatuscsvxlsxreport",
+  "title": "Device Management Status CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicemanagementstatuscsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicestatuscsvxlsxreport",
+  "title": "Device Status CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicestatuscsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "operationauditcsvxlsxreport",
+  "title": "Operation Audit CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#operationauditcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "conflictcsvxlsxreport",
+  "title": "Conflict CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#conflictcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "configurationchangeannotationcsvxlsxreport",
+  "title": "Configuration Change Annotation CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configurationchangeannotationcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "deviceeolcsvxlsxreport",
+  "title": "Device EOL CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deviceeolcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "compliancecsvxlsxreport",
+  "title": "Compliance CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#compliancecsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "useraccesscsvxlsxreport",
+  "title": "User Access CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#useraccesscsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "userauditcsvxlsxreport",
+  "title": "User Audit CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#userauditcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "configurationreviewcsvxlsxreport",
+  "title": "Configuration Review CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#configurationreviewcsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionhistorycsvxlsxreport",
+  "title": "OS Version History CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionhistorycsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialprofilescsvxlsxreport",
+  "title": "Device Credential Profiles CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialprofilescsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialscsvxlsxreport",
+  "title": "Device Credentials CSV XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialscsvxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "backupstatuscsvreport",
+  "title": "BackUp Status CSV Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#backupstatuscsvreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customcsvreport",
+  "title": "Custom CSV Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customcsvreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customtemplateresultcsvreport",
+  "title": "Custom Template Result CSV Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customtemplateresultcsvreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "discoverycsvreport",
+  "title": "Discovery CSV Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportCSVGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#discoverycsvreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "showcompliancecustomdetails",
+  "title": "Show Compliance Custom Details",
+  "method": "GET",
+  "path": "/api/json/ncmreports/showComplianceCustomReportsDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#showcompliancecustomdetails"
+ },
+ {
+  "category": "reports",
+  "anchor": "hardwareinventoryxlsxreport",
+  "title": "Hardware Inventory XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#hardwareinventoryxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "osversionxlsxreport",
+  "title": "OS Version XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#osversionxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialprofilesxlsxreport",
+  "title": "Device Credential Profiles XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialprofilesxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "devicecredentialsxlsxreport",
+  "title": "Device Credentials XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#devicecredentialsxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customxlsxreport",
+  "title": "Custom XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "backupstatusxlsxreport",
+  "title": "BackUp Status XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#backupstatusxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customtemplateresultxlsxreport",
+  "title": "Custom Template Result XLSX Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportXLSGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customtemplateresultxlsxreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "customtemplateresulttextreport",
+  "title": "CustomTemplate Result Text Report",
+  "method": "GET",
+  "path": "/api/json/ncmreports/NCMReportTextGenerator",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#customtemplateresulttextreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "annotationreportprerender",
+  "title": "Annotation Report Pre Render",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getAnnotationReportPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#annotationreportprerender"
+ },
+ {
+  "category": "reports",
+  "anchor": "deletecustomreport",
+  "title": "Delete Custom Report",
+  "method": "POST",
+  "path": "/api/json/ncmreports/deleteCustomReport",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#deletecustomreport"
+ },
+ {
+  "category": "reports",
+  "anchor": "getdeviceauditfilterdetails",
+  "title": "Get Device Audit Filter Details",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getDeviceAuditFilterDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#getdeviceauditfilterdetails"
+ },
+ {
+  "category": "reports",
+  "anchor": "getbackuphealthdata",
+  "title": "Get Backup Health Data",
+  "method": "GET",
+  "path": "/api/json/ncmreports/getBackupHealthData",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/reports.html#getbackuphealthdata"
+ },
+ {
+  "category": "settings",
+  "anchor": "listblockexcludecriteria",
+  "title": "List Block Exclude Criteria",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/listAllBlockExcludeCriteria",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listblockexcludecriteria"
+ },
+ {
+  "category": "settings",
+  "anchor": "primarymailsetupstatus",
+  "title": "Primary Mail Setup Status",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/hasPrimaryMailSettings",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#primarymailsetupstatus"
+ },
+ {
+  "category": "settings",
+  "anchor": "executeschedule",
+  "title": "Execute Schedule",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/runSchedule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#executeschedule"
+ },
+ {
+  "category": "settings",
+  "anchor": "getsyslogblockedips",
+  "title": "Get Syslog Blocked Ips",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getSysLogBlockedHosts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getsyslogblockedips"
+ },
+ {
+  "category": "settings",
+  "anchor": "unblocksyslogblockedips",
+  "title": "Unblock Syslog Blocked Ips",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/removeSysLogBlocedHosts",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#unblocksyslogblockedips"
+ },
+ {
+  "category": "settings",
+  "anchor": "listconfiglets",
+  "title": "List Configlets",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/listAllConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listconfiglets"
+ },
+ {
+  "category": "settings",
+  "anchor": "addflowconfiglet",
+  "title": "Add Flow Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/addFlowConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#addflowconfiglet"
+ },
+ {
+  "category": "settings",
+  "anchor": "getlistofflowconfiglets",
+  "title": "Get List of Flow Configlets",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/addFlowConfigletsPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getlistofflowconfiglets"
+ },
+ {
+  "category": "settings",
+  "anchor": "getflowconfigletdetails",
+  "title": "Get Flow Configlet Details",
+  "method": "GET",
+  "path": "\"http://localhost:8060/api/json/ncmsettings/getExportConfiglet",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getflowconfigletdetails"
+ },
+ {
+  "category": "settings",
+  "anchor": "getconfigletexecutionhistory",
+  "title": "Get Configlet Execution History",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/listExecutionHistory",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getconfigletexecutionhistory"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallschedules",
+  "title": "List All Schedules",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/allSchedules",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallschedules"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallshowcommands",
+  "title": "List All Show Commands",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/allshowCommands",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallshowcommands"
+ },
+ {
+  "category": "settings",
+  "anchor": "listexportconfigurationexecutionhistory",
+  "title": "List Export Configuration Execution History",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/exportConfigs",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listexportconfigurationexecutionhistory"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallpendingrequests",
+  "title": "List All Pending Requests",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/pendingRequests",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallpendingrequests"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallapprovedrequests",
+  "title": "List All Approved Requests",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/approvedRequests",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallapprovedrequests"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallrejectedrequests",
+  "title": "List All Rejected Requests",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/rejectedRequests",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallrejectedrequests"
+ },
+ {
+  "category": "settings",
+  "anchor": "listexecutableapprovedrequests",
+  "title": "List Executable Approved Requests",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getApprovedList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listexecutableapprovedrequests"
+ },
+ {
+  "category": "settings",
+  "anchor": "listlabel",
+  "title": "List Label",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/labelList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listlabel"
+ },
+ {
+  "category": "settings",
+  "anchor": "getscheduleexecutionhistory",
+  "title": "Get Schedule Execution History",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getscheduleAudit",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getscheduleexecutionhistory"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallcredentialprofiles",
+  "title": "List All Credential Profiles",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/credProfList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallcredentialprofiles"
+ },
+ {
+  "category": "settings",
+  "anchor": "devicecliconfigletresult",
+  "title": "Device CLI Configlet Result",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/detailedResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#devicecliconfigletresult"
+ },
+ {
+  "category": "settings",
+  "anchor": "devicerestconfigletresult",
+  "title": "Device REST Configlet Result",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/NCMPopulateRestConfigletExecDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#devicerestconfigletresult"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallsshkeyprofiles",
+  "title": "List All SSH Key Profiles",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/listNCMSSHKeys",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallsshkeyprofiles"
+ },
+ {
+  "category": "settings",
+  "anchor": "associatecredentials",
+  "title": "Associate Credentials",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/assocCredential",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#associatecredentials"
+ },
+ {
+  "category": "settings",
+  "anchor": "testcredentials",
+  "title": "Test Credentials",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/saveandTestResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#testcredentials"
+ },
+ {
+  "category": "settings",
+  "anchor": "editconfiglet",
+  "title": "Edit Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/updateConfiglet",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#editconfiglet"
+ },
+ {
+  "category": "settings",
+  "anchor": "addconfiglet",
+  "title": "Add Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/updateConfiglet",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#addconfiglet"
+ },
+ {
+  "category": "settings",
+  "anchor": "getsnmpprofilelist",
+  "title": "Get SNMP Profile List",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getSNMPProfiles",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getsnmpprofilelist"
+ },
+ {
+  "category": "settings",
+  "anchor": "listsupportedvendors",
+  "title": "List Supported Vendors",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/vendorList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listsupportedvendors"
+ },
+ {
+  "category": "settings",
+  "anchor": "getdevicetypeforvendor",
+  "title": "Get Device Type for Vendor",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/deviceType",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getdevicetypeforvendor"
+ },
+ {
+  "category": "settings",
+  "anchor": "checkdnsresolutionstatus",
+  "title": "Check DNS Resolution Status",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/checkDNSName",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#checkdnsresolutionstatus"
+ },
+ {
+  "category": "settings",
+  "anchor": "pingdevice",
+  "title": "Ping Device",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/pingCheck",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#pingdevice"
+ },
+ {
+  "category": "settings",
+  "anchor": "getassociatedcredential",
+  "title": "Get Associated Credential",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/getCredentials",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getassociatedcredential"
+ },
+ {
+  "category": "settings",
+  "anchor": "addcredentialprofile",
+  "title": "Add Credential Profile",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/addSharedProfile",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#addcredentialprofile"
+ },
+ {
+  "category": "settings",
+  "anchor": "getcredetialprofileinfo",
+  "title": "Get Credetial Profile Info",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/credentialPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getcredetialprofileinfo"
+ },
+ {
+  "category": "settings",
+  "anchor": "editcredentialprofile",
+  "title": "Edit Credential Profile",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/updateSharedProfile",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#editcredentialprofile"
+ },
+ {
+  "category": "settings",
+  "anchor": "getconfigletpreexecutiondetails",
+  "title": "Get Configlet Pre Execution Details",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/exeTemplatePreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getconfigletpreexecutiondetails"
+ },
+ {
+  "category": "settings",
+  "anchor": "getconfigletdetails",
+  "title": "Get Configlet Details",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/configletPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getconfigletdetails"
+ },
+ {
+  "category": "settings",
+  "anchor": "deletescheduleaudit",
+  "title": "Delete Schedule Audit",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/deleteScheduleAudit",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#deletescheduleaudit"
+ },
+ {
+  "category": "settings",
+  "anchor": "deletecredentialprofile",
+  "title": "Delete Credential Profile",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/deleteCredentials",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#deletecredentialprofile"
+ },
+ {
+  "category": "settings",
+  "anchor": "addlabel",
+  "title": "Add Label",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/addLabel",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#addlabel"
+ },
+ {
+  "category": "settings",
+  "anchor": "getcommanddetails",
+  "title": "Get Command Details",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/commandPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getcommanddetails"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallsysoids",
+  "title": "List All Sysoids",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/allSysOID",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallsysoids"
+ },
+ {
+  "category": "settings",
+  "anchor": "executeconfiglet",
+  "title": "Execute Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/execConfiglet",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#executeconfiglet"
+ },
+ {
+  "category": "settings",
+  "anchor": "executeflowconfiglet",
+  "title": "Execute Flow Configlet",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/exportFlowConfig",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#executeflowconfiglet"
+ },
+ {
+  "category": "settings",
+  "anchor": "cliconfigletexecutionsummary",
+  "title": "CLI Configlet Execution Summary",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/detailedExecResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#cliconfigletexecutionsummary"
+ },
+ {
+  "category": "settings",
+  "anchor": "getserversettings",
+  "title": "Get Server Settings",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/serverSettings",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getserversettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "editserversettings",
+  "title": "Edit Server Settings",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/updateServerSettings",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#editserversettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "listlineexcludecriteria",
+  "title": "List Line Exclude Criteria",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/excludeCriteria",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listlineexcludecriteria"
+ },
+ {
+  "category": "settings",
+  "anchor": "getdevicetemplatedetails",
+  "title": "Get Device Template Details",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getDeviceTemplateDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getdevicetemplatedetails"
+ },
+ {
+  "category": "settings",
+  "anchor": "getsnmptrapsettings",
+  "title": "Get SNMP Trap Settings",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/snmpTrapSettingsPreRender",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getsnmptrapsettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "getcustomcolumn",
+  "title": "Get Custom Column",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getCustColumns",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getcustomcolumn"
+ },
+ {
+  "category": "settings",
+  "anchor": "getncmdifflimit",
+  "title": "Get NCM Diff Limit",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getNCMDiffLimit",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getncmdifflimit"
+ },
+ {
+  "category": "settings",
+  "anchor": "deletedevicetemplate",
+  "title": "Delete Device Template",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/deleteDeviceTemplate",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#deletedevicetemplate"
+ },
+ {
+  "category": "settings",
+  "anchor": "getsshsettings",
+  "title": "Get SSH Settings",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getSSHSettings",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getsshsettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "getscpserversettings",
+  "title": "Get SCP Server Settings",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getSCPDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getscpserversettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "editscpserversettings",
+  "title": "Edit SCP Server Settings",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/updateSCPDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#editscpserversettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "editsshsettings",
+  "title": "Edit SSH Settings",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/updateSSHSettings",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#editsshsettings"
+ },
+ {
+  "category": "settings",
+  "anchor": "getnipperexecutionresult",
+  "title": "Get Nipper Execution Result",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getNipperDetailedExecResult",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getnipperexecutionresult"
+ },
+ {
+  "category": "settings",
+  "anchor": "adddiscovereddevices",
+  "title": "Add Discovered Devices",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/addDiscoveredResources",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#adddiscovereddevices"
+ },
+ {
+  "category": "settings",
+  "anchor": "getdiscoverystatus",
+  "title": "Get Discovery Status",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getDiscoveryStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getdiscoverystatus"
+ },
+ {
+  "category": "settings",
+  "anchor": "getdiscoverydetailedreport",
+  "title": "Get Discovery Detailed Report",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getDiscoveryDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getdiscoverydetailedreport"
+ },
+ {
+  "category": "settings",
+  "anchor": "getresourceidsforipaddresses",
+  "title": "Get ResourceIds for IPAddresses",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getResourceIdsForIps",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getresourceidsforipaddresses"
+ },
+ {
+  "category": "settings",
+  "anchor": "getdiscoverysummary",
+  "title": "Get Discovery Summary",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getDiscoverySummary",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getdiscoverysummary"
+ },
+ {
+  "category": "settings",
+  "anchor": "getnoninventorieddevices",
+  "title": "Get Non Inventoried Devices",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getNCMNonInventoriedDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getnoninventorieddevices"
+ },
+ {
+  "category": "settings",
+  "anchor": "getprobestatus",
+  "title": "Get Probe Status",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/ncmeeGetProbeStatus",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getprobestatus"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallprobes",
+  "title": "List All Probes",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/ncmeeListProbes",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallprobes"
+ },
+ {
+  "category": "settings",
+  "anchor": "getprobeidfordevice",
+  "title": "Get ProbeId For Device",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/ncmeeGetProbeForDevice",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getprobeidfordevice"
+ },
+ {
+  "category": "settings",
+  "anchor": "getprobedetailsfordevice",
+  "title": "Get Probe Details for Device",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/ncmeeGetProbeDetailsForDevice",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getprobedetailsfordevice"
+ },
+ {
+  "category": "settings",
+  "anchor": "getpersonalityvendorlist",
+  "title": "Get Personality Vendor List",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getNewDeviceTemplate",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getpersonalityvendorlist"
+ },
+ {
+  "category": "settings",
+  "anchor": "getdevicetemplatename",
+  "title": "Get Device Template Name",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getDeviceTemplateName",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#getdevicetemplatename"
+ },
+ {
+  "category": "settings",
+  "anchor": "syncservicenowdevices",
+  "title": "Sync Service Now Devices",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/syncServiceNowDevicesWithNCM",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#syncservicenowdevices"
+ },
+ {
+  "category": "settings",
+  "anchor": "listallvendors",
+  "title": "List All Vendors",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/vendorMap",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#listallvendors"
+ },
+ {
+  "category": "settings",
+  "anchor": "vendorwiseconfiglets",
+  "title": "Vendorwise Configlets",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getConfiglet",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#vendorwiseconfiglets"
+ },
+ {
+  "category": "settings",
+  "anchor": "vendorwisedevices",
+  "title": "Vendorwise Devices",
+  "method": "GET",
+  "path": "/api/json/ncmsettings/getDevicesforVendor",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#vendorwisedevices"
+ },
+ {
+  "category": "settings",
+  "anchor": "adddevice",
+  "title": "Add Device",
+  "method": "POST",
+  "path": "/api/json/ncmsettings/addDevice",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/settings.html#adddevice"
+ },
+ {
+  "category": "tags",
+  "anchor": "getallcredentialrules",
+  "title": "Get All Credential Rules",
+  "method": "GET",
+  "path": "/api/json/ncmtags/getAllCredentialRules",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#getallcredentialrules"
+ },
+ {
+  "category": "tags",
+  "anchor": "rendercredentialsrule",
+  "title": "Render Credentials Rule",
+  "method": "GET",
+  "path": "/api/json/ncmtags/renderCredentialsRule",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#rendercredentialsrule"
+ },
+ {
+  "category": "tags",
+  "anchor": "getcredentialruleaudit",
+  "title": "Get Credential Rule Audit",
+  "method": "GET",
+  "path": "/api/json/ncmtags/getCrRuleAudit",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#getcredentialruleaudit"
+ },
+ {
+  "category": "tags",
+  "anchor": "deletecredentialruleaudit",
+  "title": "Delete Credential Rule Audit",
+  "method": "POST",
+  "path": "/api/json/ncmtags/deleteCrRuleAudit",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#deletecredentialruleaudit"
+ },
+ {
+  "category": "tags",
+  "anchor": "gettagdetails",
+  "title": "Get Tag Details",
+  "method": "GET",
+  "path": "/api/json/ncmtags/tagPreRenders",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#gettagdetails"
+ },
+ {
+  "category": "tags",
+  "anchor": "retrievetagsdetails",
+  "title": "Retrieve Tags Details",
+  "method": "GET",
+  "path": "/api/json/ncmtags/tagsList",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#retrievetagsdetails"
+ },
+ {
+  "category": "tags",
+  "anchor": "listalltags",
+  "title": "List All Tags",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listAllTags",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listalltags"
+ },
+ {
+  "category": "tags",
+  "anchor": "updatetagcustomcolumns",
+  "title": "Update Tag Custom Columns",
+  "method": "POST",
+  "path": "/api/json/ncmtags/updateTagCustomColumnDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#updatetagcustomcolumns"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagdevices",
+  "title": "List Tag Devices",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagDevices",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagdevices"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagconfiglets",
+  "title": "List Tag Configlets",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagConfiglets",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagconfiglets"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagschedules",
+  "title": "List Tag Schedules",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagSchedules",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagschedules"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagpolicies",
+  "title": "List Tag Policies",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagPolicies",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagpolicies"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagdevicegroups",
+  "title": "List Tag Device Groups",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagDGs",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagdevicegroups"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagnotifications",
+  "title": "List Tag Notifications",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagNotifications",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagnotifications"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagcredentials",
+  "title": "List Tag Credentials",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagCredentials",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagcredentials"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagsshkeys",
+  "title": "List Tag SSH Keys",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagSSHKeys",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagsshkeys"
+ },
+ {
+  "category": "tags",
+  "anchor": "listtagusers",
+  "title": "List Tag Users",
+  "method": "GET",
+  "path": "/api/json/ncmtags/listTagUsers",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#listtagusers"
+ },
+ {
+  "category": "tags",
+  "anchor": "gettagcustomcolumns",
+  "title": "Get Tag Custom Columns",
+  "method": "GET",
+  "path": "/api/json/ncmtags/getTagCustomColumnDetails",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#gettagcustomcolumns"
+ },
+ {
+  "category": "tags",
+  "anchor": "associatetagtoresource",
+  "title": "Associate Tag to Resource",
+  "method": "POST",
+  "path": "/api/json/ncmtags/associateTagtoResource",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#associatetagtoresource"
+ },
+ {
+  "category": "tags",
+  "anchor": "retrievetagname",
+  "title": "Retrieve Tag Name",
+  "method": "GET",
+  "path": "/api/json/ncmtags/getTagName",
+  "deprecated": false,
+  "doc": "https://www.manageengine.com/network-configuration-manager/help/restapi/tags.html#retrievetagname"
+ }
+]

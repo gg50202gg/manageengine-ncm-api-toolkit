@@ -1,0 +1,5 @@
+manageengine-ncm-api-workspace/
+dist/
+__pycache__/
+*.pyc
+.DS_Store

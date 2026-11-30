@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: find-backup-failures
+expected_outcome: |
+  Identifies the backupStatus API (/api/json/ncmdevice/backupStatus) with DEVICE_GROUP_ID and a failure status value, explains how to get the group ID from the group name (getDeviceGroupsList or similar), and gives runnable curl commands that read the API key from an environment variable.

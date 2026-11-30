@@ -1,0 +1,71 @@
+[
+  {
+    "name": "ncm_search",
+    "description": "Search the 492 ManageEngine NCM REST APIs by English keywords (e.g. 'backup failure', 'unmanaged device', 'compliance report'). Returns anchor, HTTP method, path and whether the API changes data. Use before ncm_show/ncm_call; never guess endpoints.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "keywords": {
+          "type": "string",
+          "description": "Space-separated English keywords"
+        },
+        "category": {
+          "type": "string",
+          "description": "Optional category filter: Device, Backup, Change Management, Client, Compliance, Config, Configlets, Controllers, Dashboard, Enterprise, EOL, PAM, Reports, Settings, Tags"
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Max results (default 10)"
+        }
+      },
+      "required": [
+        "keywords"
+      ]
+    }
+  },
+  {
+    "name": "ncm_show",
+    "description": "Show the full specification of one NCM API: description, parameters (type, required), grid column index for sorting/filtering, example URL and sample response. Pass the anchor from ncm_search.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "api": {
+          "type": "string",
+          "description": "API anchor from ncm_search (preferred, unique), or endpoint name / path"
+        },
+        "full": {
+          "type": "boolean",
+          "description": "Return untruncated parameter descriptions and sample response"
+        }
+      },
+      "required": [
+        "api"
+      ]
+    }
+  },
+  {
+    "name": "ncm_call",
+    "description": "Call the NCM server. The base URL and API key are configured on the tool host; do not ask the user for them. For APIs marked 'changes data' you must first describe the change and get the user's explicit confirmation in their next message, then call again with confirm=true. Never set confirm=true without that confirmation. Errors usually come back as HTTP 200 with an 'error' object; the tool reports them as 'API ERROR'.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "api": {
+          "type": "string",
+          "description": "API anchor from ncm_search (preferred), endpoint name, or raw /api/json/... path"
+        },
+        "params": {
+          "type": "object",
+          "description": "Query parameters except apiKey, e.g. {\"rows\": 100, \"page\": 1} or {\"RESOURCEID\": [301, 302]}. Arrays/objects are JSON-encoded automatically.",
+          "additionalProperties": true
+        },
+        "confirm": {
+          "type": "boolean",
+          "description": "Set true ONLY after the user explicitly confirmed this exact data-changing call"
+        }
+      },
+      "required": [
+        "api"
+      ]
+    }
+  }
+]
