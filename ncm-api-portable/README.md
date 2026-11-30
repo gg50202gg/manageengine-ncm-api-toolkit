@@ -26,7 +26,7 @@ ncm-api-portable/
 ├── docs/                     ← 各分類完整文件 + errors.md（錯誤碼）
 ├── knowledge/                ← 給知識庫 / RAG 用：每支 API 一份 .md（492 份）+ 索引 + 使用說明 + 錯誤碼
 │   └── ncm-api-knowledge.jsonl ← 同內容的 JSONL（id / title / text / metadata），給向量資料庫匯入
-└── claude-skill/             ← Claude 專用 skill 版本（Claude Code / claude.ai）
+└── manageengine-ncm-api/     ← Claude 專用 skill 版本（Claude Code / claude.ai）；資料夾名稱必須與 SKILL.md 的 name 相同，請勿改名
 ```
 
 ## 2. 先設定連線（所有方式共用）
@@ -103,9 +103,9 @@ server 會自帶使用說明（MCP instructions + prompt `ncm-assistant`）。�
 - 建議切片大小 ≥ 1500 tokens，或以「一個檔案一個 chunk」匯入，避免同一支 API 的參數表被切開。
 
 ### E. Claude（Claude Code / claude.ai）
-用 `claude-skill/` 資料夾（或另外附的 `manageengine-ncm-api-skill.zip`）：
-- Claude Code：複製到 `~/.claude/skills/manageengine-ncm-api/`
-- claude.ai：Settings → Capabilities → Skills → 上傳 zip
+用 `manageengine-ncm-api/` 資料夾（或另外附的 `manageengine-ncm-api-skill.zip`）。資料夾名稱要和 SKILL.md 裡的 `name: manageengine-ncm-api` 一樣，否則匯入時會報錯：
+- Claude Code：整個資料夾複製到 `~/.claude/skills/`，變成 `~/.claude/skills/manageengine-ncm-api/SKILL.md`
+- claude.ai：Settings → Capabilities → Skills → 上傳 `manageengine-ncm-api-skill.zip`（**不要**上傳整個 `ncm-api-portable.zip`）
 
 ## 4. 模型選擇建議
 
